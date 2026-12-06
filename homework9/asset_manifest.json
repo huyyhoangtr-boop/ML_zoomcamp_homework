@@ -1,0 +1,37 @@
+{
+  "files": {
+    "hair_classifier_v1.onnx": {
+      "sha256": "2b1adcb51745b73609ac7efebf3b6199483a931ed6dfe35ab925978f4357c2d8"
+    },
+    "hair_classifier_v1.onnx.data": {
+      "sha256": "6ba88582d6098a535f918d9a56ad23800f919ad7bd5aad67e5b2bb3e289e5a7e"
+    },
+    "sample.jpeg": {
+      "sha256": "6b3ae4003b5b6d54b51ee4d5fc5f183126bb1be0bf7066e5a846785fdcbfd2f5"
+    }
+  },
+  "model": {
+    "inputs": [
+      {
+        "name": "input",
+        "shape": [
+          "s77",
+          3,
+          200,
+          200
+        ],
+        "type": "tensor(float)"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "output",
+        "shape": [
+          "s77",
+          1
+        ],
+        "type": "tensor(float)"
+      }
+    ]
+  }
+}
